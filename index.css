@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background:linear-gradient(90deg, #00fff7,#ff00ff );
+    font-family: 'Courier New', monospace;
+}
+
+.clock {
+    border: none;
+    border-radius: 10px;
+    
+    display: flex;
+    font-size: 6rem;
+    color: #00fff7;
+ 
+    text-shadow:
+    0 0 5px #00fff7,
+    0 0 10px #00fff7,
+    0 0 20px #00fff7,
+    0 0 40px #00fff7,
+    0 0 60px #00fff7,
+    0 0 80px #00fff7;
+
+}
+
+.colon {
+    margin: 00.2em;
+    color: #ff00ff;
+       text-shadow:
+       0 0 5px #ff00ff,
+    0 0 10px #ff00ff,
+    0 0 20px #ff00ff,
+    0 0 40px #ff00ff,
+    0 0 60px #ff00ff,
+    
+}
+
+
+
+@media (max-width: 576px) {
+    .clock { font-size: 3rem; }
+}
